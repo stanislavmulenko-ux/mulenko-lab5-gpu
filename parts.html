@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="З чого складається відеокарта: графічний процесор, відеопам'ять, охолодження, роз'єми.">
+  <meta name="author" content="Муленко Станіслав">
+  <title>Будова – Відеокарти для ПК</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#content">Перейти до вмісту</a>
+  <header id="header">
+    <p class="site-name">Відеокарти для ПК</p>
+    <button id="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Меню</button>
+    <nav aria-label="Головне меню">
+      <ul id="menu">
+        <li><a href="index.html">Головна</a></li>
+        <li><a href="parts.html" aria-current="page">Будова</a></li>
+        <li><a href="models.html">Моделі</a></li>
+        <li><a href="choice.html">Як обрати</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="content">
+    <h1>Будова відеокарти</h1>
+    <article class="part">
+      <figure>
+        <img src="images/chip.jpg" alt="Графічний процесор AD102 крупним планом" width="800" height="533">
+        <figcaption>Графічний процесор AD102 (GeForce RTX 4090). Фото: Fritzchens Fritz, <a href="https://commons.wikimedia.org/wiki/File:Nvidia@5nm@AdaLovelace@AD102@GeForce_RTX_4090@S_TW_2324A1_U2F028.MOW_AD102-301-A1_DSC05020-DSC05082.jpg">Wikimedia Commons</a>, CC0.</figcaption>
+      </figure>
+      <div>
+        <h2>Графічний процесор (GPU)</h2>
+        <p>Головна мікросхема плати. На відміну від центрального процесора, GPU має тисячі простих ядер, які одночасно обробляють багато пікселів і вершин.</p>
+        <p>Окремі блоки відповідають за трасування променів і за масштабування зображення.</p>
+      </div>
+    </article>
+    <article class="part">
+      <figure>
+        <img src="images/arc-a770.jpg" alt="Відеокарта Intel Arc A770 з двома вентиляторами" width="800" height="600" loading="lazy">
+        <figcaption>Intel Arc A770. Фото: Telaneo, <a href="https://commons.wikimedia.org/wiki/File:Intel_Arc_A770_front.jpg">Wikimedia Commons</a>, CC0.</figcaption>
+      </figure>
+      <div>
+        <h2>Відеопам'ять і охолодження</h2>
+        <p>У відеопам'яті (VRAM) зберігаються текстури та готові кадри. Якщо її бракує, гра починає підвантажувати дані з оперативної пам'яті й з'являються ривки.</p>
+        <p>Тепло від чипа і пам'яті відводять радіатор із тепловими трубками та вентилятори. Чим більший радіатор, тим тихіше працює карта.</p>
+      </div>
+    </article>
+    <article class="part">
+      <figure>
+        <img src="images/ports.jpg" alt="Задня планка відеокарти EVGA з відеороз'ємами" width="800" height="533" loading="lazy">
+        <figcaption>Відеороз'єми карти EVGA GeForce GTX 960. Фото: MiNe, <a href="https://commons.wikimedia.org/wiki/File:EVGA_02G-P4-2966-KR_outputs_20150129.jpg">Wikimedia Commons</a>, CC BY 2.0.</figcaption>
+      </figure>
+      <div>
+        <h2>Роз'єми</h2>
+        <p>Монітор підключають через DisplayPort або HDMI, на старіших картах є ще DVI. До материнської плати відеокарта під'єднується через слот PCI Express x16.</p>
+        <p>Потужні моделі потребують додаткового живлення: роз'ємів на 6 або 8 контактів чи 16-контактного 12V-2x6.</p>
+      </div>
+    </article>
+  </main>
+
+  <footer id="footer">
+    <p>&copy; 2026 Муленко Станіслав, група КІУКІу-25-1. Навчальний проєкт.</p>
+    <p>Назви GeForce, Radeon та Arc є торговими марками їхніх власників.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

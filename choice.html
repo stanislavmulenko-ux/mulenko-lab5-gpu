@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Поради з вибору відеокарти: роздільна здатність монітора, блок живлення, розмір корпусу.">
+  <meta name="author" content="Муленко Станіслав">
+  <title>Як обрати – Відеокарти для ПК</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#content">Перейти до вмісту</a>
+  <header id="header">
+    <p class="site-name">Відеокарти для ПК</p>
+    <button id="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Меню</button>
+    <nav aria-label="Головне меню">
+      <ul id="menu">
+        <li><a href="index.html">Головна</a></li>
+        <li><a href="parts.html">Будова</a></li>
+        <li><a href="models.html">Моделі</a></li>
+        <li><a href="choice.html" aria-current="page">Як обрати</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="content">
+    <h1>Як обрати відеокарту</h1>
+    <div class="part">
+      <ol class="steps">
+        <li><strong>Почніть з монітора.</strong> Для 1080p досить карти початкового рівня, для 1440p потрібен середній клас, для 4K – старші моделі.</li>
+        <li><strong>Перевірте обсяг пам'яті.</strong> 8 ГБ – мінімум для 1080p, для 1440p краще мати 12–16 ГБ.</li>
+        <li><strong>Порахуйте живлення.</strong> Додайте потужність відеокарти і процесора та залиште запас, орієнтуйтеся на рекомендацію виробника карти.</li>
+        <li><strong>Виміряйте корпус.</strong> Великі карти довші за 300 мм і займають три слоти.</li>
+        <li><strong>Не забудьте про процесор.</strong> Слабкий процесор не дасть швидкій відеокарті працювати на повну.</li>
+      </ol>
+      <figure>
+        <img src="images/installed.jpg" alt="Відеокарта, встановлена у корпус комп’ютера" width="800" height="600">
+        <figcaption>Intel Arc A770, встановлена в комп’ютер. Фото: Telaneo, <a href="https://commons.wikimedia.org/wiki/File:Intel_Arc_A770_installed_in_system.jpg">Wikimedia Commons</a>, CC BY-SA 3.0.</figcaption>
+      </figure>
+    </div>
+    <section>
+      <h2>Часті запитання</h2>
+      <details>
+        <summary>Чи запрацює нова карта у старому слоті PCI Express?</summary>
+        <p>Так, версії PCI Express сумісні між собою. Карта працюватиме на швидкості старішого слота, втрата продуктивності зазвичай невелика.</p>
+      </details>
+      <details>
+        <summary>Куди підключати монітор?</summary>
+        <p>До роз'єму на відеокарті, а не на материнській платі. Інакше зображення виводитиме вбудована графіка.</p>
+      </details>
+      <details>
+        <summary>Чи варто брати вживану карту?</summary>
+        <p>Це дешевше, але гарантії часто немає. Перед оплатою перевірте карту в грі або стрес-тесті та подивіться на температуру.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer id="footer">
+    <p>&copy; 2026 Муленко Станіслав, група КІУКІу-25-1. Навчальний проєкт.</p>
+    <p>Назви GeForce, Radeon та Arc є торговими марками їхніх власників.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

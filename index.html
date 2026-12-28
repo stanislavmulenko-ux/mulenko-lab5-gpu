@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Короткий довідник про відеокарти для ПК: будова, сучасні моделі та поради з вибору.">
+  <meta name="author" content="Муленко Станіслав">
+  <title>Головна – Відеокарти для ПК</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#content">Перейти до вмісту</a>
+  <header id="header">
+    <p class="site-name">Відеокарти для ПК</p>
+    <button id="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Меню</button>
+    <nav aria-label="Головне меню">
+      <ul id="menu">
+        <li><a href="index.html" aria-current="page">Головна</a></li>
+        <li><a href="parts.html">Будова</a></li>
+        <li><a href="models.html">Моделі</a></li>
+        <li><a href="choice.html">Як обрати</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="content">
+    <section class="hero">
+      <div>
+        <h1>Довідник про відеокарти для ПК</h1>
+        <p>Відеокарта створює зображення, яке ми бачимо на моніторі. Від неї залежить частота кадрів в іграх, швидкість рендерингу і монтажу відео. Тут коротко описано, з чого вона складається і як підібрати модель під свій комп'ютер.</p>
+        <a class="button" href="choice.html">Як обрати відеокарту</a>
+      </div>
+      <figure>
+        <img src="images/gpu-hero.jpg" alt="Відеокарта Gigabyte GeForce RTX 3090 Eagle з трьома вентиляторами" width="800" height="533">
+        <figcaption>Gigabyte GeForce RTX 3090 Eagle OC. Фото: PantheraLeo1359531, <a href="https://commons.wikimedia.org/wiki/File:Gigabyte_GeForce_RTX_3090_Eagle_OC_24G,_24576_MiB_GDDR6X_Front_20201114_DSC5880.jpg">Wikimedia Commons</a>, CC BY 4.0.</figcaption>
+      </figure>
+    </section>
+
+    <h2>Розділи</h2>
+    <div class="cards">
+      <article class="card">
+        <h3>Будова</h3>
+        <p>Графічний процесор, відеопам'ять, охолодження та роз'єми.</p>
+        <a href="parts.html">Про будову відеокарти</a>
+      </article>
+      <article class="card">
+        <h3>Моделі</h3>
+        <p>Таблиця карт NVIDIA, AMD та Intel з фільтром за виробником.</p>
+        <a href="models.html">Порівняння моделей</a>
+      </article>
+      <article class="card">
+        <h3>Як обрати</h3>
+        <p>Що перевірити перед купівлею: монітор, блок живлення, корпус.</p>
+        <a href="choice.html">Поради з вибору</a>
+      </article>
+    </div>
+
+    <section>
+      <h2>Вбудована чи дискретна</h2>
+      <p>Вбудована графіка міститься у процесорі й користується оперативною пам'яттю. Її вистачає для навчання, відео та простих ігор. Дискретна відеокарта – окрема плата з власною пам'яттю, вона потрібна для сучасних ігор, 3D-графіки та обчислень.</p>
+    </section>
+  </main>
+
+  <footer id="footer">
+    <p>&copy; 2026 Муленко Станіслав, група КІУКІу-25-1. Навчальний проєкт.</p>
+    <p>Назви GeForce, Radeon та Arc є торговими марками їхніх власників.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

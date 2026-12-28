@@ -1,0 +1,107 @@
+/* Стилі сайту «Відеокарти для ПК». Лабораторна робота №5 */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #e6e9ee;
+  background-color: #14181f;
+}
+
+a { color: #8fd14f; }
+
+.skip { position: absolute; left: -999px; }
+
+.skip:focus { left: 10px; top: 10px; padding: 5px 10px; background-color: #ffffff; color: #14181f; }
+
+#header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 5%;
+  background-color: #1d232d;
+  border-bottom: 3px solid #8fd14f;
+}
+
+.site-name { margin: 0; font-size: 1.4rem; font-weight: bold; }
+
+#menu { display: flex; gap: 24px; margin: 0; padding: 0; list-style: none; }
+
+#menu a { color: #e6e9ee; text-decoration: none; }
+
+#menu a:hover, #menu a[aria-current="page"] { color: #8fd14f; text-decoration: underline; }
+
+#menu-btn { display: none; padding: 6px 14px; font-size: 1rem; }
+
+#content { width: 90%; max-width: 1100px; margin: 24px auto; }
+
+h1 { line-height: 1.2; }
+
+h1, h2, h3 { color: #ffffff; }
+
+img { display: block; max-width: 100%; height: auto; border-radius: 6px; }
+
+figure { margin: 0; }
+
+figcaption { margin-top: 6px; font-size: 0.85rem; color: #b4bcc8; }
+
+.hero, .part, .pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  align-items: center;
+  margin-bottom: 32px;
+}
+
+.pair { align-items: start; margin-top: 28px; }
+
+.button {
+  display: inline-block;
+  padding: 10px 18px;
+  border-radius: 6px;
+  background-color: #8fd14f;
+  color: #14181f;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+
+.card { padding: 8px 20px 20px; border-radius: 6px; background-color: #1d232d; }
+
+.steps li { margin-bottom: 12px; }
+
+.table-wrap { overflow-x: auto; }
+
+table { width: 100%; border-collapse: collapse; }
+
+caption { margin-bottom: 6px; text-align: left; font-weight: bold; }
+
+th, td { padding: 8px 12px; border: 1px solid #3a4452; text-align: left; }
+
+th { background-color: #262e3a; }
+
+select { padding: 6px 10px; font-size: 1rem; }
+
+details { margin-bottom: 10px; padding: 10px 16px; border-radius: 6px; background-color: #1d232d; }
+
+summary { cursor: pointer; font-weight: bold; }
+
+#footer { padding: 10px 5%; text-align: center; font-size: 0.9rem; background-color: #1d232d; }
+
+/* Планшети */
+@media (max-width: 900px) {
+  .cards { grid-template-columns: 1fr 1fr; }
+}
+
+/* Телефони */
+@media (max-width: 600px) {
+  #menu-btn { display: block; }
+  nav { width: 100%; }
+  #menu { display: none; flex-direction: column; gap: 10px; padding-top: 12px; }
+  #menu.open { display: flex; }
+  .hero, .part, .pair, .cards { grid-template-columns: 1fr; }
+}

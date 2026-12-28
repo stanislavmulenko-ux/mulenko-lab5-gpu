@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Порівняння відеокарт NVIDIA GeForce RTX 50, AMD Radeon RX 9000 та Intel Arc: пам'ять, потужність, призначення.">
+  <meta name="author" content="Муленко Станіслав">
+  <title>Моделі – Відеокарти для ПК</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#content">Перейти до вмісту</a>
+  <header id="header">
+    <p class="site-name">Відеокарти для ПК</p>
+    <button id="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Меню</button>
+    <nav aria-label="Головне меню">
+      <ul id="menu">
+        <li><a href="index.html">Головна</a></li>
+        <li><a href="parts.html">Будова</a></li>
+        <li><a href="models.html" aria-current="page">Моделі</a></li>
+        <li><a href="choice.html">Як обрати</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="content">
+    <h1>Порівняння моделей</h1>
+    <p>У таблиці наведено карти поточних серій: GeForce RTX 50, Radeon RX 9000 та Arc B. Потужність указана для еталонних версій, у карт інших виробників вона може відрізнятися.</p>
+    <p class="filter">
+      <label for="vendor">Виробник чипа:</label>
+      <select id="vendor">
+        <option value="">Усі</option>
+        <option>NVIDIA</option>
+        <option>AMD</option>
+        <option>Intel</option>
+      </select>
+      <span id="count" aria-live="polite"></span>
+    </p>
+    <div class="table-wrap">
+      <table id="models">
+        <caption>Характеристики відеокарт</caption>
+        <thead>
+          <tr><th scope="col">Модель</th><th scope="col">Чип</th><th scope="col">Відеопам'ять</th><th scope="col">Потужність, Вт</th><th scope="col">Для чого</th></tr>
+        </thead>
+        <tbody>
+          <tr data-vendor="NVIDIA"><td>GeForce RTX 5090</td><td>NVIDIA</td><td>32 ГБ GDDR7</td><td>575</td><td>4K, робота з 3D</td></tr>
+          <tr data-vendor="NVIDIA"><td>GeForce RTX 5080</td><td>NVIDIA</td><td>16 ГБ GDDR7</td><td>360</td><td>4K</td></tr>
+          <tr data-vendor="NVIDIA"><td>GeForce RTX 5070 Ti</td><td>NVIDIA</td><td>16 ГБ GDDR7</td><td>300</td><td>1440p, 4K</td></tr>
+          <tr data-vendor="NVIDIA"><td>GeForce RTX 5070</td><td>NVIDIA</td><td>12 ГБ GDDR7</td><td>250</td><td>1440p</td></tr>
+          <tr data-vendor="NVIDIA"><td>GeForce RTX 5060</td><td>NVIDIA</td><td>8 ГБ GDDR7</td><td>145</td><td>1080p</td></tr>
+          <tr data-vendor="AMD"><td>Radeon RX 9070 XT</td><td>AMD</td><td>16 ГБ GDDR6</td><td>304</td><td>1440p, 4K</td></tr>
+          <tr data-vendor="AMD"><td>Radeon RX 9070</td><td>AMD</td><td>16 ГБ GDDR6</td><td>220</td><td>1440p</td></tr>
+          <tr data-vendor="AMD"><td>Radeon RX 9060 XT</td><td>AMD</td><td>8 або 16 ГБ GDDR6</td><td>150–160</td><td>1080p, 1440p</td></tr>
+          <tr data-vendor="Intel"><td>Arc B580</td><td>Intel</td><td>12 ГБ GDDR6</td><td>190</td><td>1080p, 1440p</td></tr>
+          <tr data-vendor="Intel"><td>Arc B570</td><td>Intel</td><td>10 ГБ GDDR6</td><td>150</td><td>1080p</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="pair">
+      <figure>
+        <img src="images/rtx5060ti.jpg" alt="Відеокарта PNY GeForce RTX 5060 Ti з двома вентиляторами" width="800" height="533" loading="lazy">
+        <figcaption>PNY GeForce RTX 5060 Ti 16 ГБ. Фото: FreeMediaKid!, <a href="https://commons.wikimedia.org/wiki/File:Nvidia_GeForce_RTX_5060_Ti_16GB,_PNY_Overclocked_Dual_Fan,_front.jpg">Wikimedia Commons</a>, CC BY-SA 4.0.</figcaption>
+      </figure>
+      <figure>
+        <img src="images/radeon.jpg" alt="Відеокарта XFX Radeon з трьома вентиляторами" width="800" height="356" loading="lazy">
+        <figcaption>Карта XFX Radeon попереднього покоління (RX 6750 XT). Фото: VladoKosto, <a href="https://commons.wikimedia.org/wiki/File:XFX_Radeon_RX_6750_XT.jpg">Wikimedia Commons</a>, CC BY 4.0.</figcaption>
+      </figure>
+    </div>
+  </main>
+
+  <footer id="footer">
+    <p>&copy; 2026 Муленко Станіслав, група КІУКІу-25-1. Навчальний проєкт.</p>
+    <p>Назви GeForce, Radeon та Arc є торговими марками їхніх власників.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
